@@ -1,0 +1,8 @@
+groq>=0.9
+faiss-cpu>=1.8
+sentence-transformers>=3.0
+numpy
+pandas
+requests
+python-dotenv
+streamlit>=1.35

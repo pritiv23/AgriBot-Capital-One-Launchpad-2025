@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# generated / large data (rebuild with build_corpus.py + ingest.py)
+data/docs.jsonl
+data/raw/kcc.csv
+index/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
